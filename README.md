@@ -1,7 +1,7 @@
 # team-readme.
 # Atensor-Morao
 ## About
-We are grade 9 students writing a readme program
+We are grade 9 students writing a README. program
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|

@@ -1,7 +1,7 @@
 # team-readme.
 # Atensor-Morao
 ## About
-This repository is for our branching and merge conflict activity.
+We are grade 9 students writing a README program.
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|

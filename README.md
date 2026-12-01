@@ -1,7 +1,7 @@
 # team-readme.
 # Atensor-Morao
 ## About
-Our course revolves around Computer Science 3, and we are in section 9 - Potassium instructed by Instructor Kyle M. Enorio
+This repository is for our branching and merge conflict activity.
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
